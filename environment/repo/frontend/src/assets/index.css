@@ -1,0 +1,89 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Custom Element Plus Overrides to fit Amber theme */
+.el-button--primary {
+  --el-button-bg-color: #f59e0b !important;
+  --el-button-border-color: #f59e0b !important;
+  --el-button-hover-bg-color: #fbbf24 !important;
+  --el-button-hover-border-color: #fbbf24 !important;
+  --el-button-active-bg-color: #d97706 !important;
+  --el-button-active-border-color: #d97706 !important;
+}
+
+.el-tabs__active-bar {
+  background-color: #f59e0b !important;
+}
+
+.el-tabs__item.is-active {
+  color: #f59e0b !important;
+}
+
+.el-switch.is-checked .el-switch__core {
+  background-color: #f59e0b !important;
+  border-color: #f59e0b !important;
+}
+
+.el-radio-button__orig-radio:checked + .el-radio-button__inner {
+  background-color: #f59e0b !important;
+  border-color: #f59e0b !important;
+  box-shadow: -1px 0 0 0 #f59e0b !important;
+}
+
+/* Premium Animations */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-10px) rotate(2deg);
+  }
+}
+
+.animate-float {
+  animation: float 4s ease-in-out infinite;
+}
+
+.premium-card {
+  @apply bg-white rounded-2xl shadow-premium border border-slate-100 transition-all duration-300;
+}
+
+.premium-card:hover {
+  @apply shadow-premium-hover -translate-y-0.5 border-amber-100;
+}
+
+/* Soft pulse for active indicators */
+@keyframes pulse-soft {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: .7;
+    transform: scale(1.05);
+  }
+}
+
+.animate-pulse-soft {
+  animation: pulse-soft 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}

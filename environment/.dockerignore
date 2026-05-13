@@ -1,0 +1,10 @@
+# Exclude node modules and local caches
+**/node_modules
+**/dist
+**/.git
+**/.vscode
+**/.idea
+**/*.sqlite
+**/__pycache__
+**/.venv
+**/npm-debug.log
